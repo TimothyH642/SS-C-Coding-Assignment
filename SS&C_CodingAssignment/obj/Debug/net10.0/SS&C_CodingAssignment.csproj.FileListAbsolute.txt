@@ -1,0 +1,14 @@
+G:\Documents\Coursera\CPP\Projects\SS&C_CodingAssignment\bin\Debug\net10.0\SS&C_CodingAssignment.exe
+G:\Documents\Coursera\CPP\Projects\SS&C_CodingAssignment\bin\Debug\net10.0\SS&C_CodingAssignment.deps.json
+G:\Documents\Coursera\CPP\Projects\SS&C_CodingAssignment\bin\Debug\net10.0\SS&C_CodingAssignment.runtimeconfig.json
+G:\Documents\Coursera\CPP\Projects\SS&C_CodingAssignment\bin\Debug\net10.0\SS&C_CodingAssignment.dll
+G:\Documents\Coursera\CPP\Projects\SS&C_CodingAssignment\bin\Debug\net10.0\SS&C_CodingAssignment.pdb
+G:\Documents\Coursera\CPP\Projects\SS&C_CodingAssignment\obj\Debug\net10.0\SS&C_CodingAssignment.GeneratedMSBuildEditorConfig.editorconfig
+G:\Documents\Coursera\CPP\Projects\SS&C_CodingAssignment\obj\Debug\net10.0\SS&C_CodingAssignment.AssemblyInfoInputs.cache
+G:\Documents\Coursera\CPP\Projects\SS&C_CodingAssignment\obj\Debug\net10.0\SS&C_CodingAssignment.AssemblyInfo.cs
+G:\Documents\Coursera\CPP\Projects\SS&C_CodingAssignment\obj\Debug\net10.0\SS&C_CodingAssignment.csproj.CoreCompileInputs.cache
+G:\Documents\Coursera\CPP\Projects\SS&C_CodingAssignment\obj\Debug\net10.0\SS&C_CodingAssignment.dll
+G:\Documents\Coursera\CPP\Projects\SS&C_CodingAssignment\obj\Debug\net10.0\refint\SS&C_CodingAssignment.dll
+G:\Documents\Coursera\CPP\Projects\SS&C_CodingAssignment\obj\Debug\net10.0\SS&C_CodingAssignment.pdb
+G:\Documents\Coursera\CPP\Projects\SS&C_CodingAssignment\obj\Debug\net10.0\SS&C_CodingAssignment.genruntimeconfig.cache
+G:\Documents\Coursera\CPP\Projects\SS&C_CodingAssignment\obj\Debug\net10.0\ref\SS&C_CodingAssignment.dll
