@@ -5,7 +5,6 @@
 // Summary: Class to store and handle various text filters.
 // --------------------------------------------------------
 
-using System;
 using System.Text.RegularExpressions;
 
 public class StringFilters

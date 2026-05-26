@@ -6,9 +6,6 @@
 // fixed location.
 // --------------------------------------------------------
 
-using System;
-using System.IO;
-
 public class TxtFileOpener
 {
 	/// <summary>

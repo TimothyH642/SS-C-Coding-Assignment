@@ -1,21 +1,21 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "G:\\Documents\\Coursera\\CPP\\Projects\\SS\u0026C_CodingAssignment\\",
+  "WorkspaceRootPath": "G:\\AdamantGamingStudios\\SourceTree\\SS\u0026C Coding Assignment\\SS\u0026C_CodingAssignment\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{EE0812F1-B827-2473-FB4A-0C9F939F90D6}|SS\u0026C_CodingAssignment.csproj|g:\\documents\\coursera\\cpp\\projects\\ss\u0026c_codingassignment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{EE0812F1-B827-2473-FB4A-0C9F939F90D6}|SS\u0026C_CodingAssignment.csproj|g:\\adamantgamingstudios\\sourcetree\\ss\u0026c coding assignment\\ss\u0026c_codingassignment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EE0812F1-B827-2473-FB4A-0C9F939F90D6}|SS\u0026C_CodingAssignment.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EE0812F1-B827-2473-FB4A-0C9F939F90D6}|SS\u0026C_CodingAssignment.csproj|g:\\documents\\coursera\\cpp\\projects\\ss\u0026c_codingassignment\\txtfileopener.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{EE0812F1-B827-2473-FB4A-0C9F939F90D6}|SS\u0026C_CodingAssignment.csproj|g:\\adamantgamingstudios\\sourcetree\\ss\u0026c coding assignment\\ss\u0026c_codingassignment\\txtfileopener.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EE0812F1-B827-2473-FB4A-0C9F939F90D6}|SS\u0026C_CodingAssignment.csproj|solutionrelative:txtfileopener.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EE0812F1-B827-2473-FB4A-0C9F939F90D6}|SS\u0026C_CodingAssignment.csproj|g:\\documents\\coursera\\cpp\\projects\\ss\u0026c_codingassignment\\stringfilters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{EE0812F1-B827-2473-FB4A-0C9F939F90D6}|SS\u0026C_CodingAssignment.csproj|g:\\adamantgamingstudios\\sourcetree\\ss\u0026c coding assignment\\ss\u0026c_codingassignment\\stringfilters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EE0812F1-B827-2473-FB4A-0C9F939F90D6}|SS\u0026C_CodingAssignment.csproj|solutionrelative:stringfilters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{10C184AC-A6A8-4B3E-A4CC-F13B630AE0A5}|..\\SS\u0026C Tests\\SS\u0026C Tests.csproj|g:\\documents\\coursera\\cpp\\projects\\ss\u0026c tests\\filtertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\Documents\\Coursera\\CPP\\Projects\\SS\u0026C Tests\\FilterTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -32,9 +32,9 @@
               "DocumentIndex": 3,
               "Title": "FilterTests.cs",
               "DocumentMoniker": "G:\\Documents\\Coursera\\CPP\\Projects\\SS\u0026C Tests\\FilterTests.cs",
-              "RelativeDocumentMoniker": "..\\SS\u0026C Tests\\FilterTests.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Documents\\Coursera\\CPP\\Projects\\SS\u0026C Tests\\FilterTests.cs",
               "ToolTip": "G:\\Documents\\Coursera\\CPP\\Projects\\SS\u0026C Tests\\FilterTests.cs",
-              "RelativeToolTip": "..\\SS\u0026C Tests\\FilterTests.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Documents\\Coursera\\CPP\\Projects\\SS\u0026C Tests\\FilterTests.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-25T15:38:11.325Z",
@@ -44,11 +44,11 @@
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "StringFilters.cs",
-              "DocumentMoniker": "G:\\Documents\\Coursera\\CPP\\Projects\\SS\u0026C_CodingAssignment\\StringFilters.cs",
+              "DocumentMoniker": "G:\\AdamantGamingStudios\\SourceTree\\SS\u0026C Coding Assignment\\SS\u0026C_CodingAssignment\\StringFilters.cs",
               "RelativeDocumentMoniker": "StringFilters.cs",
-              "ToolTip": "G:\\Documents\\Coursera\\CPP\\Projects\\SS\u0026C_CodingAssignment\\StringFilters.cs",
+              "ToolTip": "G:\\AdamantGamingStudios\\SourceTree\\SS\u0026C Coding Assignment\\SS\u0026C_CodingAssignment\\StringFilters.cs",
               "RelativeToolTip": "StringFilters.cs",
-              "ViewState": "AgIAADUAAAAAAAAAAAAowFAAAAAEAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-25T15:36:55.217Z",
               "EditorCaption": ""
@@ -57,11 +57,11 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "TxtFileOpener.cs",
-              "DocumentMoniker": "G:\\Documents\\Coursera\\CPP\\Projects\\SS\u0026C_CodingAssignment\\TxtFileOpener.cs",
+              "DocumentMoniker": "G:\\AdamantGamingStudios\\SourceTree\\SS\u0026C Coding Assignment\\SS\u0026C_CodingAssignment\\TxtFileOpener.cs",
               "RelativeDocumentMoniker": "TxtFileOpener.cs",
-              "ToolTip": "G:\\Documents\\Coursera\\CPP\\Projects\\SS\u0026C_CodingAssignment\\TxtFileOpener.cs",
+              "ToolTip": "G:\\AdamantGamingStudios\\SourceTree\\SS\u0026C Coding Assignment\\SS\u0026C_CodingAssignment\\TxtFileOpener.cs",
               "RelativeToolTip": "TxtFileOpener.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAAyAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAA7AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-25T15:36:47.567Z",
               "EditorCaption": ""
@@ -70,9 +70,9 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "G:\\Documents\\Coursera\\CPP\\Projects\\SS\u0026C_CodingAssignment\\Program.cs",
+              "DocumentMoniker": "G:\\AdamantGamingStudios\\SourceTree\\SS\u0026C Coding Assignment\\SS\u0026C_CodingAssignment\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "G:\\Documents\\Coursera\\CPP\\Projects\\SS\u0026C_CodingAssignment\\Program.cs",
+              "ToolTip": "G:\\AdamantGamingStudios\\SourceTree\\SS\u0026C Coding Assignment\\SS\u0026C_CodingAssignment\\Program.cs",
               "RelativeToolTip": "Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

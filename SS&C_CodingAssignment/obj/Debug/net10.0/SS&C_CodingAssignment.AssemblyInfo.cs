@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SS&C_CodingAssignment")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e0e2ba1929638662de8a42fb178ed776a882ce6f")]
 [assembly: System.Reflection.AssemblyProductAttribute("SS&C_CodingAssignment")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SS&C_CodingAssignment")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
