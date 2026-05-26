@@ -15,11 +15,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "G:\\AdamantGamingStudios\\SourceTree\\SS&C Coding Assignment\\SS&C_CodingAssignment\\SS&C_CodingAssignment.csproj",
+      "projectUniqueName": "G:\\AdamantGamingStudios\\SourceTree\\SS&C Coding Assignment_Refactor\\SS&C_CodingAssignment\\SS&C_CodingAssignment.csproj",
       "projectName": "SS&C_CodingAssignment",
-      "projectPath": "G:\\AdamantGamingStudios\\SourceTree\\SS&C Coding Assignment\\SS&C_CodingAssignment\\SS&C_CodingAssignment.csproj",
+      "projectPath": "G:\\AdamantGamingStudios\\SourceTree\\SS&C Coding Assignment_Refactor\\SS&C_CodingAssignment\\SS&C_CodingAssignment.csproj",
       "packagesPath": "C:\\Users\\Tim\\.nuget\\packages\\",
-      "outputPath": "G:\\AdamantGamingStudios\\SourceTree\\SS&C Coding Assignment\\SS&C_CodingAssignment\\obj\\",
+      "outputPath": "G:\\AdamantGamingStudios\\SourceTree\\SS&C Coding Assignment_Refactor\\SS&C_CodingAssignment\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",

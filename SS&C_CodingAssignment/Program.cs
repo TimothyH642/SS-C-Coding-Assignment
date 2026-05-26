@@ -1,7 +1,18 @@
-﻿TxtFileOpener txtFileOpener = new TxtFileOpener();
-StringFilters stringFilters = new StringFilters();
+﻿List<IStringFilter> filters = new()
+{
+    new LessThanThreeFilter(),
+    new CharTFilter(),
+    new MiddleVowelFilter()
+};
+
+TxtFileOpener txtFileOpener = new TxtFileOpener();
+StringFilterPipeline pipeline = new StringFilterPipeline(filters);
 
 string fileContents = txtFileOpener.OpenFile();
 
-Console.WriteLine("\n\nAll Filters:\n" + stringFilters.FilterAll(fileContents));
+string result = pipeline.Filter(fileContents);
+
+Console.WriteLine("All Filters:\n");
+Console.WriteLine(result);
+
 Console.ReadLine();

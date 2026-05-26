@@ -12,3 +12,18 @@ G:\Documents\Coursera\CPP\Projects\SS&C_CodingAssignment\obj\Debug\net10.0\refin
 G:\Documents\Coursera\CPP\Projects\SS&C_CodingAssignment\obj\Debug\net10.0\SS&C_CodingAssignment.pdb
 G:\Documents\Coursera\CPP\Projects\SS&C_CodingAssignment\obj\Debug\net10.0\SS&C_CodingAssignment.genruntimeconfig.cache
 G:\Documents\Coursera\CPP\Projects\SS&C_CodingAssignment\obj\Debug\net10.0\ref\SS&C_CodingAssignment.dll
+G:\AdamantGamingStudios\SourceTree\SS&C Coding Assignment_Refactor\SS&C_CodingAssignment\bin\Debug\net10.0\SS&C_CodingAssignment.exe
+G:\AdamantGamingStudios\SourceTree\SS&C Coding Assignment_Refactor\SS&C_CodingAssignment\bin\Debug\net10.0\SS&C_CodingAssignment.deps.json
+G:\AdamantGamingStudios\SourceTree\SS&C Coding Assignment_Refactor\SS&C_CodingAssignment\bin\Debug\net10.0\SS&C_CodingAssignment.runtimeconfig.json
+G:\AdamantGamingStudios\SourceTree\SS&C Coding Assignment_Refactor\SS&C_CodingAssignment\bin\Debug\net10.0\SS&C_CodingAssignment.dll
+G:\AdamantGamingStudios\SourceTree\SS&C Coding Assignment_Refactor\SS&C_CodingAssignment\bin\Debug\net10.0\SS&C_CodingAssignment.pdb
+G:\AdamantGamingStudios\SourceTree\SS&C Coding Assignment_Refactor\SS&C_CodingAssignment\obj\Debug\net10.0\SS&C_CodingAssignment.GeneratedMSBuildEditorConfig.editorconfig
+G:\AdamantGamingStudios\SourceTree\SS&C Coding Assignment_Refactor\SS&C_CodingAssignment\obj\Debug\net10.0\SS&C_CodingAssignment.AssemblyInfoInputs.cache
+G:\AdamantGamingStudios\SourceTree\SS&C Coding Assignment_Refactor\SS&C_CodingAssignment\obj\Debug\net10.0\SS&C_CodingAssignment.AssemblyInfo.cs
+G:\AdamantGamingStudios\SourceTree\SS&C Coding Assignment_Refactor\SS&C_CodingAssignment\obj\Debug\net10.0\SS&C_CodingAssignment.csproj.CoreCompileInputs.cache
+G:\AdamantGamingStudios\SourceTree\SS&C Coding Assignment_Refactor\SS&C_CodingAssignment\obj\Debug\net10.0\SS&C_CodingAssignment.sourcelink.json
+G:\AdamantGamingStudios\SourceTree\SS&C Coding Assignment_Refactor\SS&C_CodingAssignment\obj\Debug\net10.0\SS&C_CodingAssignment.dll
+G:\AdamantGamingStudios\SourceTree\SS&C Coding Assignment_Refactor\SS&C_CodingAssignment\obj\Debug\net10.0\refint\SS&C_CodingAssignment.dll
+G:\AdamantGamingStudios\SourceTree\SS&C Coding Assignment_Refactor\SS&C_CodingAssignment\obj\Debug\net10.0\SS&C_CodingAssignment.pdb
+G:\AdamantGamingStudios\SourceTree\SS&C Coding Assignment_Refactor\SS&C_CodingAssignment\obj\Debug\net10.0\SS&C_CodingAssignment.genruntimeconfig.cache
+G:\AdamantGamingStudios\SourceTree\SS&C Coding Assignment_Refactor\SS&C_CodingAssignment\obj\Debug\net10.0\ref\SS&C_CodingAssignment.dll

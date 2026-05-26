@@ -1,21 +1,34 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "G:\\AdamantGamingStudios\\SourceTree\\SS\u0026C Coding Assignment\\SS\u0026C_CodingAssignment\\",
+  "WorkspaceRootPath": "G:\\AdamantGamingStudios\\SourceTree\\SS\u0026C Coding Assignment_Refactor\\SS\u0026C_CodingAssignment\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{EE0812F1-B827-2473-FB4A-0C9F939F90D6}|SS\u0026C_CodingAssignment.csproj|g:\\adamantgamingstudios\\sourcetree\\ss\u0026c coding assignment\\ss\u0026c_codingassignment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{EE0812F1-B827-2473-FB4A-0C9F939F90D6}|SS\u0026C_CodingAssignment.csproj|g:\\adamantgamingstudios\\sourcetree\\ss\u0026c coding assignment_refactor\\ss\u0026c_codingassignment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EE0812F1-B827-2473-FB4A-0C9F939F90D6}|SS\u0026C_CodingAssignment.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EE0812F1-B827-2473-FB4A-0C9F939F90D6}|SS\u0026C_CodingAssignment.csproj|g:\\adamantgamingstudios\\sourcetree\\ss\u0026c coding assignment\\ss\u0026c_codingassignment\\txtfileopener.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EE0812F1-B827-2473-FB4A-0C9F939F90D6}|SS\u0026C_CodingAssignment.csproj|solutionrelative:txtfileopener.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EE0812F1-B827-2473-FB4A-0C9F939F90D6}|SS\u0026C_CodingAssignment.csproj|g:\\adamantgamingstudios\\sourcetree\\ss\u0026c coding assignment_refactor\\ss\u0026c_codingassignment\\scripts\\services\\stringfilterpipeline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE0812F1-B827-2473-FB4A-0C9F939F90D6}|SS\u0026C_CodingAssignment.csproj|solutionrelative:scripts\\services\\stringfilterpipeline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EE0812F1-B827-2473-FB4A-0C9F939F90D6}|SS\u0026C_CodingAssignment.csproj|g:\\adamantgamingstudios\\sourcetree\\ss\u0026c coding assignment\\ss\u0026c_codingassignment\\stringfilters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EE0812F1-B827-2473-FB4A-0C9F939F90D6}|SS\u0026C_CodingAssignment.csproj|solutionrelative:stringfilters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EE0812F1-B827-2473-FB4A-0C9F939F90D6}|SS\u0026C_CodingAssignment.csproj|g:\\adamantgamingstudios\\sourcetree\\ss\u0026c coding assignment_refactor\\ss\u0026c_codingassignment\\scripts\\services\\txtfileopener.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE0812F1-B827-2473-FB4A-0C9F939F90D6}|SS\u0026C_CodingAssignment.csproj|solutionrelative:scripts\\services\\txtfileopener.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\Documents\\Coursera\\CPP\\Projects\\SS\u0026C Tests\\FilterTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EE0812F1-B827-2473-FB4A-0C9F939F90D6}|SS\u0026C_CodingAssignment.csproj|g:\\adamantgamingstudios\\sourcetree\\ss\u0026c coding assignment_refactor\\ss\u0026c_codingassignment\\scripts\\filters\\middlevowelfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE0812F1-B827-2473-FB4A-0C9F939F90D6}|SS\u0026C_CodingAssignment.csproj|solutionrelative:scripts\\filters\\middlevowelfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE0812F1-B827-2473-FB4A-0C9F939F90D6}|SS\u0026C_CodingAssignment.csproj|g:\\adamantgamingstudios\\sourcetree\\ss\u0026c coding assignment_refactor\\ss\u0026c_codingassignment\\scripts\\filters\\lessthanthreefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE0812F1-B827-2473-FB4A-0C9F939F90D6}|SS\u0026C_CodingAssignment.csproj|solutionrelative:scripts\\filters\\lessthanthreefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE0812F1-B827-2473-FB4A-0C9F939F90D6}|SS\u0026C_CodingAssignment.csproj|g:\\adamantgamingstudios\\sourcetree\\ss\u0026c coding assignment_refactor\\ss\u0026c_codingassignment\\scripts\\filters\\chartfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE0812F1-B827-2473-FB4A-0C9F939F90D6}|SS\u0026C_CodingAssignment.csproj|solutionrelative:scripts\\filters\\chartfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE0812F1-B827-2473-FB4A-0C9F939F90D6}|SS\u0026C_CodingAssignment.csproj|g:\\adamantgamingstudios\\sourcetree\\ss\u0026c coding assignment_refactor\\ss\u0026c_codingassignment\\scripts\\interfaces\\istringfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE0812F1-B827-2473-FB4A-0C9F939F90D6}|SS\u0026C_CodingAssignment.csproj|solutionrelative:scripts\\interfaces\\istringfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -25,56 +38,95 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "FilterTests.cs",
-              "DocumentMoniker": "G:\\Documents\\Coursera\\CPP\\Projects\\SS\u0026C Tests\\FilterTests.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\..\\Documents\\Coursera\\CPP\\Projects\\SS\u0026C Tests\\FilterTests.cs",
-              "ToolTip": "G:\\Documents\\Coursera\\CPP\\Projects\\SS\u0026C Tests\\FilterTests.cs",
-              "RelativeToolTip": "..\\..\\..\\..\\Documents\\Coursera\\CPP\\Projects\\SS\u0026C Tests\\FilterTests.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-25T15:38:11.325Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "StringFilters.cs",
-              "DocumentMoniker": "G:\\AdamantGamingStudios\\SourceTree\\SS\u0026C Coding Assignment\\SS\u0026C_CodingAssignment\\StringFilters.cs",
-              "RelativeDocumentMoniker": "StringFilters.cs",
-              "ToolTip": "G:\\AdamantGamingStudios\\SourceTree\\SS\u0026C Coding Assignment\\SS\u0026C_CodingAssignment\\StringFilters.cs",
-              "RelativeToolTip": "StringFilters.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Title": "TxtFileOpener.cs",
+              "DocumentMoniker": "G:\\AdamantGamingStudios\\SourceTree\\SS\u0026C Coding Assignment_Refactor\\SS\u0026C_CodingAssignment\\Scripts\\Services\\TxtFileOpener.cs",
+              "RelativeDocumentMoniker": "Scripts\\Services\\TxtFileOpener.cs",
+              "ToolTip": "G:\\AdamantGamingStudios\\SourceTree\\SS\u0026C Coding Assignment_Refactor\\SS\u0026C_CodingAssignment\\Scripts\\Services\\TxtFileOpener.cs",
+              "RelativeToolTip": "Scripts\\Services\\TxtFileOpener.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-25T15:36:55.217Z",
+              "WhenOpened": "2026-05-26T23:31:45.919Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "TxtFileOpener.cs",
-              "DocumentMoniker": "G:\\AdamantGamingStudios\\SourceTree\\SS\u0026C Coding Assignment\\SS\u0026C_CodingAssignment\\TxtFileOpener.cs",
-              "RelativeDocumentMoniker": "TxtFileOpener.cs",
-              "ToolTip": "G:\\AdamantGamingStudios\\SourceTree\\SS\u0026C Coding Assignment\\SS\u0026C_CodingAssignment\\TxtFileOpener.cs",
-              "RelativeToolTip": "TxtFileOpener.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAA7AAAAAAAAAA==",
+              "Title": "StringFilterPipeline.cs",
+              "DocumentMoniker": "G:\\AdamantGamingStudios\\SourceTree\\SS\u0026C Coding Assignment_Refactor\\SS\u0026C_CodingAssignment\\Scripts\\Services\\StringFilterPipeline.cs",
+              "RelativeDocumentMoniker": "Scripts\\Services\\StringFilterPipeline.cs",
+              "ToolTip": "G:\\AdamantGamingStudios\\SourceTree\\SS\u0026C Coding Assignment_Refactor\\SS\u0026C_CodingAssignment\\Scripts\\Services\\StringFilterPipeline.cs",
+              "RelativeToolTip": "Scripts\\Services\\StringFilterPipeline.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-25T15:36:47.567Z",
+              "WhenOpened": "2026-05-26T23:31:45.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MiddleVowelFilter.cs",
+              "DocumentMoniker": "G:\\AdamantGamingStudios\\SourceTree\\SS\u0026C Coding Assignment_Refactor\\SS\u0026C_CodingAssignment\\Scripts\\Filters\\MiddleVowelFilter.cs",
+              "RelativeDocumentMoniker": "Scripts\\Filters\\MiddleVowelFilter.cs",
+              "ToolTip": "G:\\AdamantGamingStudios\\SourceTree\\SS\u0026C Coding Assignment_Refactor\\SS\u0026C_CodingAssignment\\Scripts\\Filters\\MiddleVowelFilter.cs",
+              "RelativeToolTip": "Scripts\\Filters\\MiddleVowelFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T23:31:38.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LessThanThreeFilter.cs",
+              "DocumentMoniker": "G:\\AdamantGamingStudios\\SourceTree\\SS\u0026C Coding Assignment_Refactor\\SS\u0026C_CodingAssignment\\Scripts\\Filters\\LessThanThreeFilter.cs",
+              "RelativeDocumentMoniker": "Scripts\\Filters\\LessThanThreeFilter.cs",
+              "ToolTip": "G:\\AdamantGamingStudios\\SourceTree\\SS\u0026C Coding Assignment_Refactor\\SS\u0026C_CodingAssignment\\Scripts\\Filters\\LessThanThreeFilter.cs",
+              "RelativeToolTip": "Scripts\\Filters\\LessThanThreeFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T23:31:36.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CharTFilter.cs",
+              "DocumentMoniker": "G:\\AdamantGamingStudios\\SourceTree\\SS\u0026C Coding Assignment_Refactor\\SS\u0026C_CodingAssignment\\Scripts\\Filters\\CharTFilter.cs",
+              "RelativeDocumentMoniker": "Scripts\\Filters\\CharTFilter.cs",
+              "ToolTip": "G:\\AdamantGamingStudios\\SourceTree\\SS\u0026C Coding Assignment_Refactor\\SS\u0026C_CodingAssignment\\Scripts\\Filters\\CharTFilter.cs",
+              "RelativeToolTip": "Scripts\\Filters\\CharTFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T23:31:35.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IStringFilter.cs",
+              "DocumentMoniker": "G:\\AdamantGamingStudios\\SourceTree\\SS\u0026C Coding Assignment_Refactor\\SS\u0026C_CodingAssignment\\Scripts\\Interfaces\\IStringFilter.cs",
+              "RelativeDocumentMoniker": "Scripts\\Interfaces\\IStringFilter.cs",
+              "ToolTip": "G:\\AdamantGamingStudios\\SourceTree\\SS\u0026C Coding Assignment_Refactor\\SS\u0026C_CodingAssignment\\Scripts\\Interfaces\\IStringFilter.cs",
+              "RelativeToolTip": "Scripts\\Interfaces\\IStringFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T23:31:32.259Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "G:\\AdamantGamingStudios\\SourceTree\\SS\u0026C Coding Assignment\\SS\u0026C_CodingAssignment\\Program.cs",
+              "DocumentMoniker": "G:\\AdamantGamingStudios\\SourceTree\\SS\u0026C Coding Assignment_Refactor\\SS\u0026C_CodingAssignment\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "G:\\AdamantGamingStudios\\SourceTree\\SS\u0026C Coding Assignment\\SS\u0026C_CodingAssignment\\Program.cs",
+              "ToolTip": "G:\\AdamantGamingStudios\\SourceTree\\SS\u0026C Coding Assignment_Refactor\\SS\u0026C_CodingAssignment\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAATAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-24T21:51:15.71Z",
               "EditorCaption": ""
